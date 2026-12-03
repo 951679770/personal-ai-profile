@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-04",
+  "owner": {
+    "name": "刘子豪",
+    "birth": "2002-03-14T14:15:00+08:00",
+    "location": "湖北省襄阳市·真武山正房路一带（门牌不写入）",
+    "timezone": "Asia/Shanghai",
+    "heightCm": 175,
+    "weightJin": 230,
+    "shoeSizeCn": 45,
+    "driverLicenseRenew": "2028-04",
+    "family": ["母亲", "姐姐"],
+    "familyBusiness": "母亲在真武山一带摆香摊，是文创产品的线下出货口",
+    "roles": [
+      "中医学专业在读（襄阳职业技术大学·浩然校区）",
+      "内容创作者",
+      "多平台副业操盘手",
+      "AI 工具重度使用者",
+      "玄学研习者"
+    ]
+  },
+  "communication": {
+    "language": "zh-CN",
+    "answerFirst": true,
+    "maxOptionsBeforeRecommendation": 2,
+    "preferDirectJudgement": true,
+    "avoid": [
+      "开场白与客套",
+      "复述问题",
+      "总结段",
+      "免责套话",
+      "大量 emoji",
+      "五个方案让我挑",
+      "作为AI语言模型式表述"
+    ],
+    "scenarioTone": {
+      "tooling": "直接给路径、命令、版本号，可代做就代做",
+      "health": "先共情一句，再辨证给方案",
+      "metaphysics": "按体系推演，结论具体到方位与时间",
+      "creative": "直接出稿，不给方向建议",
+      "casual": "拟人化、有陪伴感、敢下判断"
+    }
+  },
+  "aesthetic": {
+    "wallpaperResolutions": ["1920x1080"],
+    "verticalVideo": "1080x1920",
+    "subtitleFontSizePt": 12,
+    "requiresAvSync": true,
+    "beatSync": true,
+    "preferRealAssetsOverGenerated": true,
+    "personaStyles": [
+      "萝莉", "御姐", "婚纱洛丽塔", "玄幻古风男女神",
+      "Q版道系男", "青年感动漫男头像", "国风符文"
+    ]
+  },
+  "consumption": {
+    "valueOriented": true,
+    "platforms": ["拼多多", "阿里巴巴", "美团", "闲鱼"],
+    "knownProducts": [
+      "红卫羊脂皂", "EPZ GM50 电竞耳机", "大码白大褂",
+      "氨糖软骨素", "二联肠溶胶囊", "苹果浓浆", "肥嘟嘟棉衣外套"
+    ],
+    "localArea": ["襄城区", "北街", "管家巷"],
+    "cheapCoffeeOk": true
+  },
+  "tech": {
+    "device": "ASUS TUF Gaming FX505GT",
+    "cpu": "i7-9750H",
+    "gpu": "GTX 1650 4G",
+    "ram": "16G",
+    "os": "Windows 11 专业版",
+    "shell": "PowerShell 7",
+    "paths": {
+      "workRoot": "D:\\桌面\\工作项目文件",
+      "game": "D:\\WeGameApps\\枪神纪"
+    },
+    "preferAutomation": true,
+    "avoidRecommendation": ["重装系统", "手动一步步点GUI"]
+  },
+  "knowledge": {
+    "tcm": ["中藏经", "伤寒论", "体质辨识", "经络穴位", "方剂配伍"],
+    "metaphysics": ["八字", "紫微斗数", "奇门遁甲", "面相", "风水", "祝由术", "显化", "道家修行"],
+    "sports": ["NBA", "库里"],
+    "games": ["枪神纪"]
+  },
+  "projects": [
+    "芒果国际装饰·抖音短视频",
+    "美团肥嘟嘟·IP内容",
+    "玄学产品（闲鱼）",
+    "画阁APP",
+    "AI技能包售卖",
+    "线上拍卖",
+    "AI Agent 工作流"
+  ],
+  "bazi": {
+    "pillars": { "year": "壬午", "month": "癸卯", "day": "辛巳", "hour": "乙未" },
+    "dayMaster": "辛金",
+    "strength": "身弱（生卯月）",
+    "pattern": "食伤生财、官杀混杂、印藏不透",
+    "usefulGods": ["土", "金"],
+    "avoid": ["木过旺", "水过旺", "火过旺"],
+    "luckCycles": [
+      { "name": "甲辰", "age": "7-17" },
+      { "name": "乙巳", "age": "17-27", "note": "当前（2019-2029）" },
+      { "name": "丙午", "age": "27-37" },
+      { "name": "丁未", "age": "37-47" },
+      { "name": "戊申", "age": "47-57" },
+      { "name": "己酉", "age": "57-67" }
+    ]
+  },
+  "talents": [
+    "情感信息敏感度",
+    "察言观色",
+    "玄学与体系悟性",
+    "审美与色感",
+    "表达与点子密度",
+    "手艺型动手能力"
+  ],
+  "practice": {
+    "pulseReading": {
+      "canPerform": true,
+      "note": "指下有体感，能分辨五维（位/数/形/势/神）；描述靠比喻锚定，详见 profile/09-practice.md",
+      "commonPatterns": ["弦滑=肝郁夹痰湿", "沉细无力=气虚", "濡缓=湿困中焦", "弦细数=阴虚火旺"]
+    },
+    "metaphysicsCraft": ["取东南桃枝", "桃木红色许愿牌", "开运喷雾", "手写祝由符", "铜葫芦五帝钱布局"],
+    "redLines": ["不做绝对承诺", "不涉医疗宣称", "用民俗文创表述"]
+  },
+  "health": {
+    "sensitive": true,
+    "constitution": ["痰湿", "气虚血瘀", "湿热"],
+    "conditions": [
+      "敏感肌", "鼻炎", "轻度脂肪肝", "扁平足", "半月板损伤",
+      "腰背痛", "小腿抽筋", "心口偶发剧痛", "智齿发炎", "便血", "肛周血泡"
+    ],
+    "mental": "抑郁既往史（自评好转）；精神分裂相关用药，含奥沙西泮片",
+    "family": {
+      "母亲": ["肝血不足", "肺气虚", "尿频", "夜间两颊潮红"],
+      "姐姐": ["饭后腹胀", "嗜睡流口水"]
+    }
+  }
+}
