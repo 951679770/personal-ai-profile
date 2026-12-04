@@ -42,8 +42,8 @@ personal-ai-profile/
 打开 `quick-prompt.md`，全选复制，粘到「自定义指令 / 系统提示词 / 记忆」里。约 400 字，够用。
 
 **3. 多平台同步**
-在 GitHub 建仓 → 每次更新只改这一个仓库 → 各处引用同一个 raw 链接：
-`https://raw.githubusercontent.com/<你的用户名>/personal-ai-profile/main/AGENTS.md`
+每次更新只改这一个仓库 → 各处引用同一个 raw 链接：
+`https://raw.githubusercontent.com/951679770/personal-ai-profile/main/AGENTS.md`
 支持"从网址导入知识库"的产品（NotebookLM、Cherry Studio 知识库、Dify）直接填这个链接。
 
 **4. 本地软链（一台机器，多处共用）**
